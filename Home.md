@@ -1,10 +1,10 @@
 ## **Seja bem vindo ao projeto do Team Comput3iros!**
 
 **Team:**
-* Hilderlan da Silva Almeida
+* Hilderlan Almeida
 * Matheus Tito
 * Pedro Vítor
-* Lucas Vinícius Gomes de Brito
+* Lucas Vinícius
 
 **-> Especificação dos Requisitos do Software a ser desenvolvido**
 
