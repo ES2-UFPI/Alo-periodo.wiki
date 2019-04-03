@@ -2,7 +2,7 @@
 
 **Team:**
 * Hilderlan Almeida
-* Matheus Tito
+* Mateus Tito
 * Pedro Vítor
 * Lucas Vinícius
 
