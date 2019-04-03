@@ -12,4 +12,4 @@
 
 **-> Padrão da Arquitetura**
 
-Blackboard
+Arquitetura de repositório - Blackboard
