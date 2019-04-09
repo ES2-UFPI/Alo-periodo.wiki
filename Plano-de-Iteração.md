@@ -36,9 +36,9 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 # **História Planejada**
 
 ***
-|Iteração     | Caso de uso | Pontos  | Estimativa de duração | Responsável     | Finalizada  |
+|Iteração     | Tarefas | Pontos  | Estimativa de duração | Responsável     | Finalizada  |
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
-| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Criar componente Documento     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
@@ -48,14 +48,14 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 # **Retrospectiva**
 
 ***
-## **Oq foi feito?**
+## **O que foi feito?**
 
 * Nada
 * Nada
 * Nada
 * Nada
 
-## **Oq não foi feito?**
+## **O que não foi feito?**
 
 * Tudo
 * Tudo
