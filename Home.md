@@ -19,5 +19,6 @@ Arquitetura de repositório - Blackboard
 
 ### Referências
 
-[React](https://reactjs.org/)
-[Firebase](https://firebase.google.com/?hl=pt-br)
+*[Documentação React](https://reactjs.org/docs/getting-started.html)
+*[Documentação Firebase](https://firebase.google.com/?hl=pt-br)
+*[Documentação JavaScript](https://devdocs.io/javascript/)
