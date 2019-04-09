@@ -36,14 +36,14 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 # **História Planejada**
 
 ***
-|Iteração     | Caso de uso | Pontos  | Estimativa de duração | Responsável           | Finalizada  |
-|:-----------:|:-----------:|:-------:|:---------------------:|:---------------------:|:-----------:|
-| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan            |      Ok     |
-| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan            |      Ok     |
-| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan            |      Ok     |
-| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan            |      Ok     |
-| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan            |      Ok     |
-| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan            |      Ok     |
+|Iteração     | Caso de uso | Pontos  | Estimativa de duração | Responsável     | Finalizada  |
+|:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
+| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan      |<ul><li>[ ] Ok </li></ul> |
 
 # **Retrospectiva**
 
