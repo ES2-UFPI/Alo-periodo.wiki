@@ -3,7 +3,7 @@
 ### Objetivos
    O projeto Alo Periodo tem o objetivo de proporcionar uma plataforma de compartilhamento de documentos universitários, bem como disponibilizar um sistema de monitoria para determinadas disciplinas, onde os novos universitários que estiverem ingressando em um novo período de seu curso possam ter uma base de auxílio para serem aprovados ao fim do período.
 
-### Team:
+### Team
 * Hilderlan Almeida
 * Mateus Tito
 * Pedro Vítor
@@ -19,6 +19,8 @@ Arquitetura de repositório - Blackboard
 
 ### Referências
 
-*[Documentação React](https://reactjs.org/docs/getting-started.html)
-*[Documentação Firebase](https://firebase.google.com/?hl=pt-br)
-*[Documentação JavaScript](https://devdocs.io/javascript/)
+[Documentação React](https://reactjs.org/docs/getting-started.html)
+
+[Documentação Firebase](https://firebase.google.com/?hl=pt-br)
+
+[Documentação JavaScript](https://devdocs.io/javascript/)
