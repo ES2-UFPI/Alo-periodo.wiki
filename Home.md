@@ -16,3 +16,8 @@
 ### Padrão da Arquitetura
 
 Arquitetura de repositório - Blackboard
+
+### Referências
+
+[React](https://reactjs.org/)
+[Firebase](https://firebase.google.com/?hl=pt-br)
