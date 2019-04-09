@@ -22,6 +22,7 @@
 
 # **Papéis**
 
+***
 Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (Done). No entanto, um integrante não pode revisar o código implementado por ele mesmo.
 
 ***
