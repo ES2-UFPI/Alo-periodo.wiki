@@ -44,3 +44,25 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan            |      Ok     |
 | 1ª Iteração |     UC2     |    1    |       4 Dias          |  Hilderlan            |      Ok     |
 
+# **Retrospectiva**
+
+## **Oq foi feito?**
+
+* Nada
+* Nada
+* Nada
+* Nada
+
+## **Oq não foi feito?**
+
+* Tudo
+* Tudo
+* Tudo
+* Tudo
+
+## **Dificuldades**
+
+* Tudo
+* Tudo
+* Tudo
+* Tudo
