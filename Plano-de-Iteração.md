@@ -29,9 +29,9 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |           Papel           |       Nome        | Github           |
 |:-------------------------:|:-----------------:|:----------------:|
 | Desenvolvedor e Avaliador | Hilderlan Almeida | @Hilderlan       |
-| Desenvolvedor e Avaliador | Mateus Tito       | @Hilderlan       |
-| Desenvolvedor e Avaliador | Pedro Vítor       | @Hilderlan       |
-| Desenvolvedor e Avaliador | Lucas Vinícius    | @Hilderlan       |
+| Desenvolvedor e Avaliador | Mateus Tito       | @mateustito       |
+| Desenvolvedor e Avaliador | Pedro Vítor       | @       |
+| Desenvolvedor e Avaliador | Lucas Vinícius    | @       |
 
 # **História Planejada**
 
