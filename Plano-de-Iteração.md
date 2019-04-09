@@ -20,7 +20,7 @@
 | Duração            | 15 dias    |
 | Pontos planejados  |   x        |
 
-# **Papéis**
+## **Papéis**
 
 ***
 Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (Done). No entanto, um integrante não pode revisar o código implementado por ele mesmo.
@@ -33,7 +33,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | Desenvolvedor e Avaliador | Pedro Vítor       | @       |
 | Desenvolvedor e Avaliador | Lucas Vinícius    | @       |
 
-# **História Planejada**
+##  **História Planejada**
 
 ***
 |Iteração     | Casos de Uso | Pontos  | Estimativa de duração | Responsável     | Finalizada  |
@@ -45,7 +45,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 1ª Iteração |     Login no sistema     |    11    |       10 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Logout do sistema     |    11    |       10 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 
-# **Retrospectiva**
+## **Retrospectiva**
 
 ***
 ## **O que foi feito?**
