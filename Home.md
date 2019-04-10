@@ -22,6 +22,7 @@
 ### Padrão da Arquitetura
 
 Arquitetura de repositório - Blackboard
+* Servidor central para o gerenciamento das atividades
 
 
 ### Referências
