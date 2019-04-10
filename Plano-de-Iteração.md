@@ -40,10 +40,10 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 1ª Iteração |     Criar o componente Universitário     |    1    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Criar a tela de cadastro de Universitários     |    3    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Criar componente Documento     |    4    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
-| 1ª Iteração |     Configurar o firebase ao projeto     |    7    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
-| 1ª Iteração |     Tela de Login do Universitário    |    11    |       10 Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Tela de Login do Universitário    |    5    |       5 Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Tela de Logout do Universitário     |    5    |       5 Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Configurar o firebase ao projeto     |    7    |       8 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Persistir o dado no banco     |    11    |       10 Dias          |        |<ul><li>[ ] Ok </li></ul> |
-| 1ª Iteração |     Tela de Logout do Universitário     |    11    |       10 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 
 ## **Retrospectiva**
 
