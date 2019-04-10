@@ -36,10 +36,10 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ***
 |Iteração     | Casos de Uso | Pontos  | Estimativa de duração | Responsável     | Finalizada  |
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
-| 1ª Iteração |     Criar componente Documento     |    4    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Criar a tela de Documentos     |    1    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Criar o componente Universitário     |    1    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Criar a tela de cadastro de Universitários     |    3    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Criar componente Documento     |    4    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Configurar o firebase ao projeto     |    7    |       4 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Login no sistema     |    11    |       10 Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Logout do sistema     |    11    |       10 Dias          |        |<ul><li>[ ] Ok </li></ul> |
