@@ -15,7 +15,7 @@ Agora, devemos realizar a instalação dos pacotes do Firebase com o comando:
 No projeto, para fins de uma melhor organização, vamos criar uma nova pasta para guardar os scripts necessário;
 Nela, criamos um novo arquivo _JavaScript_ e adicionaremos o código de inicialização:
 
-`// Initialize Firebase`
+
   `var config = {`
     `apiKey: "AIzaSyCu6yHfSPtDhKSIhsD5JV7T8oXk3mD8s3Q",`
     `authDomain: "alo-periodo-849f3.firebaseapp.com",`
@@ -25,6 +25,7 @@ Nela, criamos um novo arquivo _JavaScript_ e adicionaremos o código de iniciali
     `messagingSenderId: "1096022847812"`
   `};`
   `firebase.initializeApp(config);`
+
 
 Tudo ok até aqui...
 
