@@ -24,6 +24,7 @@ Nela, criamos um novo arquivo _JavaScript_ e adicionaremos o código de iniciali
     `storageBucket: "alo-periodo-849f3.appspot.com",`
     `messagingSenderId: "1096022847812"`
   `};`
+  
   `firebase.initializeApp(config);`
 
 
