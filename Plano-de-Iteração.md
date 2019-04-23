@@ -4,6 +4,7 @@
 |Data        | Versão | Descrição                         |         Autor        |
 |:----------:|:------:|:---------------------------------:|:--------------------:|
 | 09/04/2019 |   0.1  | Definição da 1ª iteração          | Hilderlan Almeida    |
+| 23/04/2019 |   0.1  | Finalização da 1ª iteração          | Mateus Tito    |
 
 # **1ª Iteração**
 
