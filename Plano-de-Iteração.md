@@ -97,3 +97,15 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 2ª Iteração |     Exibir as iniciais do nome do Universitário que estiver logado     |        |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Persistir no banco o arquivo do Upload (criação do Projeto)    |        |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID)     |        |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+
+
+## **Retrospectiva**
+
+***
+## **O que foi feito?**
+
+
+## **O que não foi feito?**
+
+
+## **Dificuldades**
