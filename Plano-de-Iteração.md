@@ -46,7 +46,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 1ª Iteração |     Tela de Logout do Universitário     |    5    |       5 Dias          |        |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Configurar o firebase ao projeto     |    7    |       8 Dias          |        |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Persistir dados do Universitário no banco     |    11    |       10 Dias          |        |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Persistir dados do Documento no banco     |    11    |       10 Dias          |        |<ul><li>[x] Ok </li></ul> |
+| 1ª Iteração |     Persistir dados do Documento no banco     |    11    |       10 Dias          |        |<ul><li>[x] Ok </li></ul> |
 
 ## **Retrospectiva**
 
@@ -83,3 +83,17 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | Data de término    | /05/2019 |
 | Duração            |  dias    |
 | Pontos planejados  |   x        |
+
+
+##  **História Planejada**
+
+
+***
+|Iteração     | Casos de Uso | Pontos  | Estimativa de duração | Responsável     | Finalizada  |
+|:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
+| 2ª Iteração |     Exibir na página inicial os Projetos recuperados do Firebase     |        |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Persistir os Universitários cadastrados no banco     |        |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Permitir o Login do Universitário no sistema     |        |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Exibir as iniciais do nome do Universitário que estiver logado     |        |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Persistir no banco o arquivo do Upload (criação do Projeto)    |        |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID)     |        |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
