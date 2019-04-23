@@ -70,7 +70,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 - De modo geral, desenvolver com React utilizando a integração com o Firebase.
 
-****
+**
 # **2ª Iteração**
 
 ## **Informações básicas**
