@@ -68,3 +68,17 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ## **Dificuldades**
 
 - De modo geral, desenvolver com React utilizando a integração com o Firebase.
+
+
+# **2ª Iteração**
+
+## **Informações básicas**
+
+***
+|Descrição           | Valor      |
+|:------------------:|:----------:|
+| Número da iteração |   2        |
+| Data de início     | 23/04/2019 |
+| Data de término    | /05/2019 |
+| Duração            |  dias    |
+| Pontos planejados  |   x        |
