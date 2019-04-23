@@ -5,6 +5,7 @@
 |:----------:|:------:|:---------------------------------:|:--------------------:|
 | 09/04/2019 |   0.1  | Definição da 1ª iteração          | Hilderlan Almeida    |
 | 23/04/2019 |   0.1  | Finalização da 1ª iteração          | Mateus Tito    |
+| 23/04/2019 |   0.2  | Definição da 2ª iteração          | Mateus Tito    |
 
 # **1ª Iteração**
 
