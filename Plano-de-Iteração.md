@@ -51,6 +51,19 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ***
 ## **O que foi feito?**
 
+- Criação da Tela para cadastro de Documento;
+- Criação do Componente Documento, referente ao projeto com o arquivo que será postado no sistema;
+- Criação do Componente Universitário;
+- Criação da Tela para cadastro do Universitário no sistema;
+- Criação da Tela para Login do Universitário, permitindo este adentrar no sistema com sua conta;
+- Criação da Tela de Logout do Universitário, permitindo este sair da sua conta;
+- Configuração do Firebase ao projeto, para garantir a persistência dos dados;
+- Persistir no banco o Documento criado pelo Universitário na Tela de cadastro de Documento.
+
 ## **O que não foi feito?**
 
+- Persistência dos dados no banco dos Universitários que foram cadastrados no sistema.
+
 ## **Dificuldades**
+
+- De modo geral, desenvolver com React utilizando a integração com o Firebase.
