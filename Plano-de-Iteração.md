@@ -40,7 +40,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
 | 1ª Iteração |     Criar a tela de Documentos     |    1    |       4 Dias          | @Hilderlan       |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Criar o componente Universitário     |    1    |       4 Dias          | @mateustito       |<ul><li>[x] Ok </li></ul> |
-| 1ª Iteração |     Criar a tela de cadastro de Universitários     |    3    |       4 Dias          |        |<ul><li>[x] Ok </li></ul> |
+| 1ª Iteração |     Criar a tela de cadastro de Universitários     |    3    |       4 Dias          | @pvitoraluz       |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Criar componente Documento     |    4    |       4 Dias          |  @lucasvinicius1      |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Tela de Login do Universitário    |    5    |       5 Dias          | @Hilderlan       |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Tela de Logout do Universitário     |    5    |       5 Dias          | @pvitoraluz        |<ul><li>[x] Ok </li></ul> |
