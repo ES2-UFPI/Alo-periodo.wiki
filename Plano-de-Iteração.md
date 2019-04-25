@@ -14,11 +14,11 @@
 ***
 |Descrição           | Valor      |
 |:------------------:|:----------:|
-| Número da iteração |   1        |
+| Número da iteração |     1      |
 | Data de início     | 09/04/2019 |
 | Data de término    | 24/04/2019 |
-| Duração            | 15 dias    |
-| Pontos planejados  |   x        |
+| Duração            |  15 dias   |
+| Pontos planejados  |     48     |
 
 ## **Papéis**
 
@@ -69,7 +69,8 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 ## **Dificuldades**
 
-- De modo geral, desenvolver com React utilizando a integração com o Firebase.
+- Desenvolver com React utilizando a integração com o Firebase para persistência dos dados;
+- Desenvolvimento do projeto utilizando o GitHub.
 
 
 
@@ -80,11 +81,11 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ***
 |Descrição           | Valor      |
 |:------------------:|:----------:|
-| Número da iteração |   2        |
+| Número da iteração |     2      |
 | Data de início     | 23/04/2019 |
 | Data de término    | 09/05/2019 |
-| Duração            |  15 dias    |
-| Pontos planejados  |   x        |
+| Duração            |  15 dias   |
+| Pontos planejados  |     50     |
 
 
 ##  **História Planejada**
@@ -93,19 +94,19 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ***
 |Iteração     | Casos de Uso | Pontos  | Estimativa de duração | Responsável     | Finalizada  |
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
-| 2ª Iteração |     Exibir na página inicial os Projetos recuperados do Firebase     |    5    |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Persistir os Universitários cadastrados no banco     |   5     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Permitir o Login do Universitário no sistema     |   6     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Exibir na página inicial os Projetos recuperados do Firebase     |    4    |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Persistir os Universitários cadastrados no banco     |   4     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Permitir o Login do Universitário no sistema     |   4     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Exibir as iniciais do nome do Universitário que estiver logado     |    2    |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Persistir no banco o arquivo do Upload (criação do Projeto)    |   10     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID)     |    6    |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID)     |    3    |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Abrir menu de opções ao selecionar um projeto a partir da tela inicial     |    3    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Permitir que o universitário exclua projetos cadastrados     |    3    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Criar mensagens de conclusão para os eventos     |     2   |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Ao clicar no icone do usuário, exibir sub-menu com opções de configuração     |    5    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Incrementar interface do sistema     |    2    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Permitir logout do usuário     |    3    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Exibir as informações do arquivo a ser upado     |    2    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Exibir as informações do arquivo a ser upado     |    5    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 
 
 ## **Retrospectiva**
