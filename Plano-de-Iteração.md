@@ -99,7 +99,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 2ª Iteração |     Permitir o Login do Universitário no sistema     |   4     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Exibir as iniciais do nome do Universitário que estiver logado     |    2    |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Persistir no banco o arquivo do Upload (criação do Projeto)    |   10     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID)     |    3    |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID)     |    3    |        Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Abrir menu de opções ao selecionar um projeto a partir da tela inicial     |    3    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Permitir que o universitário exclua projetos cadastrados     |    3    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Criar mensagens de conclusão para os eventos     |     2   |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
