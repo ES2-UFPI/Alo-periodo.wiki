@@ -47,6 +47,13 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 1ª Iteração |     Configurar o firebase ao projeto     |    7    |       8 Dias          | @mateustito       |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Persistir dados do Universitário no banco     |    11    |       10 Dias          | @mateustito       |<ul><li>[ ] Ok </li></ul> |
 | 1ª Iteração |     Persistir dados do Documento no banco     |    11    |       10 Dias          | @Hilderlan       |<ul><li>[x] Ok </li></ul> |
+| 1ª Iteração |     Abrir menu de opções ao selecionar um projeto a partir da tela inicial     |        |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Permitir que o universitário exclua projetos cadastrados     |        |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Criar mensagens de conclusão para os eventos     |        |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Ao clicar no icone do usuário, exibir sub-menu com opções de configuração     |        |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Incrementar interface do sistema     |        |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Permitir logout do usuário     |        |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Exibir as informações do arquivo a ser upado     |        |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 
 ## **Retrospectiva**
 
