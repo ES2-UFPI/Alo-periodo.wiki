@@ -94,7 +94,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ***
 |Iteração     | Casos de Uso | Pontos  | Estimativa de duração | Responsável     | Finalizada  |
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
-| 2ª Iteração |     Exibir na página inicial os Projetos recuperados do Firebase     |    4    |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Exibir na página inicial os Projetos recuperados do Firebase     |    4    |        Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Persistir os Universitários cadastrados no banco     |   4     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Permitir o Login do Universitário no sistema     |   4     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Exibir as iniciais do nome do Universitário que estiver logado     |    2    |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
