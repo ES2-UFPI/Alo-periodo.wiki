@@ -85,7 +85,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | Data de início     | 23/04/2019 |
 | Data de término    | 09/05/2019 |
 | Duração            |  15 dias   |
-| Pontos planejados  |     50     |
+| Pontos planejados  |     45     |
 
 
 ## **Papéis**
