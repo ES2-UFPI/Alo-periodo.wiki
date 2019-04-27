@@ -108,18 +108,18 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ***
 |Iteração     | Casos de Uso | Pontos  | Estimativa de duração |  Responsável    | Finalizada  |
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
-| 2ª Iteração |     Exibir na página inicial os Projetos recuperados do Firebase     |    4    |        Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
-| 2ª Iteração |     Persistir os Universitários cadastrados no banco     |   4     |        Dias          |   @mateustito     |<ul><li>[x] Ok </li></ul> |
-| 2ª Iteração |     Permitir o Login do Universitário no sistema     |   4     |        Dias          |     @mateustito      |<ul><li>[x] Ok </li></ul> |
-| 2ª Iteração |     Exibir as iniciais do nome do Universitário que estiver logado     |    2    |        Dias          |    @pvitoraluz    |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Persistir no banco o arquivo do Upload (criação do Projeto)    |   10     |        Dias          |         @pvitoraluz   |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID)     |    3    |        Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
-| 2ª Iteração |     Abrir menu de opções ao selecionar um projeto a partir da tela inicial     |    3    |        Dias          | @lucasvinicius1 |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Permitir que o universitário exclua projetos cadastrados     |    3    |        Dias          | @Hilderlan  |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Criar mensagens de conclusão para os eventos     |     2   |        Dias          | @pvitoraluz |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Exibir na página inicial os Projetos recuperados do Firebase     |    4    |      2 Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
+| 2ª Iteração |     Persistir os Universitários cadastrados no banco     |   4     |      3 Dias          |   @mateustito     |<ul><li>[x] Ok </li></ul> |
+| 2ª Iteração |     Permitir o Login do Universitário no sistema     |   4     |        4 Dias          |     @mateustito      |<ul><li>[x] Ok </li></ul> |
+| 2ª Iteração |     Exibir as iniciais do nome do Universitário que estiver logado     |    2    |      2 Dias          |    @pvitoraluz    |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Persistir no banco o arquivo do Upload (criação do Projeto)    |   10     |      5 Dias          |         @pvitoraluz   |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID)     |    3    |      3 Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
+| 2ª Iteração |     Abrir menu de opções ao selecionar um projeto a partir da tela inicial     |    3    |      5 Dias          | @lucasvinicius1 |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Permitir que o universitário exclua projetos cadastrados     |    3    |      3 Dias          | @Hilderlan  |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Criar mensagens de conclusão para os eventos     |     2   |      2 Dias          | @pvitoraluz |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Ao clicar no icone do usuário, exibir sub-menu com opções de configuração     |    5    |        Dias          |  @Hilderlan  |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Incrementar interface do sistema     |    2    |        Dias          |  @Hilderlan |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Permitir logout do usuário     |    3    |        Dias          |   @mateustito  |<ul><li>[x] Ok </li></ul> |
+| 2ª Iteração |     Incrementar interface do sistema     |    2    |      2 Dias          |  @Hilderlan |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Permitir logout do usuário     |    3    |      4 Dias          |   @mateustito  |<ul><li>[x] Ok </li></ul> |
 
 
 ## **Retrospectiva**
