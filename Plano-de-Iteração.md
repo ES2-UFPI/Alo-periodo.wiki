@@ -88,6 +88,20 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | Pontos planejados  |     50     |
 
 
+## **Papéis**
+
+***
+Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (Done). No entanto, um integrante não pode revisar o código implementado por ele mesmo.
+
+***
+|           Papel           |       Nome        | Github           |
+|:-------------------------:|:-----------------:|:----------------:|
+| Desenvolvedor e Avaliador | Hilderlan Almeida | @Hilderlan       |
+| Desenvolvedor e Avaliador | Mateus Tito       | @mateustito      |
+| Desenvolvedor e Avaliador | Pedro Vítor       | @pvitoraluz      |
+| Desenvolvedor             | Lucas Vinícius    | @lucasvinicius1  |
+
+
 ##  **História Planejada**
 
 
@@ -98,7 +112,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 2ª Iteração |     Persistir os Universitários cadastrados no banco     |   4     |        Dias          |   @mateustito     |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Permitir o Login do Universitário no sistema     |   4     |        Dias          |     @mateustito      |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Exibir as iniciais do nome do Universitário que estiver logado     |    2    |        Dias          |    @pvitoraluz    |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Persistir no banco o arquivo do Upload (criação do Projeto)    |   10     |        Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Persistir no banco o arquivo do Upload (criação do Projeto)    |   10     |        Dias          |         @pvitoraluz   |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID)     |    3    |        Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Abrir menu de opções ao selecionar um projeto a partir da tela inicial     |    3    |        Dias          | @lucasvinicius1 |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Permitir que o universitário exclua projetos cadastrados     |    3    |        Dias          | @Hilderlan  |<ul><li>[ ] Ok </li></ul> |
@@ -106,7 +120,6 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 2ª Iteração |     Ao clicar no icone do usuário, exibir sub-menu com opções de configuração     |    5    |        Dias          |  @Hilderlan  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Incrementar interface do sistema     |    2    |        Dias          |  @Hilderlan |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Permitir logout do usuário     |    3    |        Dias          |   @mateustito  |<ul><li>[x] Ok </li></ul> |
-| 2ª Iteração |     Exibir as informações do arquivo a ser upado     |    5    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 
 
 ## **Retrospectiva**
