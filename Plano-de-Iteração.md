@@ -105,7 +105,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 2ª Iteração |     Criar mensagens de conclusão para os eventos     |     2   |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Ao clicar no icone do usuário, exibir sub-menu com opções de configuração     |    5    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Incrementar interface do sistema     |    2    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Permitir logout do usuário     |    3    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Permitir logout do usuário     |    3    |        Dias          |   @mateustito  |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Exibir as informações do arquivo a ser upado     |    5    |        Dias          |  |<ul><li>[ ] Ok </li></ul> |
 
 
