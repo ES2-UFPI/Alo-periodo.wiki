@@ -45,7 +45,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 1ª Iteração |     Tela de Login do Universitário    |    5    |       5 Dias          | @Hilderlan       |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Tela de Logout do Universitário     |    5    |       5 Dias          | @pvitoraluz        |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Configurar o firebase ao projeto     |    7    |       8 Dias          | @mateustito       |<ul><li>[x] Ok </li></ul> |
-| 1ª Iteração |     Persistir dados do Universitário no banco     |    11    |       10 Dias          | @mateustito       |<ul><li>[ ] Ok </li></ul> |
+| 1ª Iteração |     Persistir dados do Universitário no banco     |    11    |       10 Dias          | @mateustito       |<ul><li>[x] Ok </li></ul> |
 | 1ª Iteração |     Persistir dados do Documento no banco     |    11    |       10 Dias          | @Hilderlan       |<ul><li>[x] Ok </li></ul> |
 
 
