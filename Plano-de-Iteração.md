@@ -109,8 +109,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |Iteração     | Casos de Uso | Pontos  | Estimativa de duração |  Responsável    | Finalizada  |
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
 | 2ª Iteração |     Exibir na página inicial os Projetos recuperados do Firebase #12    |    4    |      2 Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
-| 2ª Iteração |     Permitir SignUp de Universitário no FB #26    |    3    |      3 Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
-| 2ª Iteração |     Persistir os Universitários cadastrados no banco  #13   |   4     |      3 Dias          |   @mateustito     |<ul><li>[x] Ok </li></ul> |
+| 2ª Iteração |     Permitir SignUp de Universitário no FB #26    |    7    |      5 Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Permitir o Login do Universitário no sistema  #14   |   4     |        4 Dias          |     @mateustito      |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Exibir as iniciais do nome do Universitário que estiver logado #15    |    2    |      2 Dias          |    @pvitoraluz    |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Persistir no banco o arquivo do Upload (criação do Projeto)    |   7     |      6 Dias          |         @pvitoraluz   |<ul><li>[ ] Ok </li></ul> |
