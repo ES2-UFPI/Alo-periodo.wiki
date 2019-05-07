@@ -134,6 +134,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Permitir o SignUp do Universitário no sistema
 - Fazer a linkagem do Projeto aos seus detalhes correspondentes
 - Exibir na Home os Projetos que foram criados pelos Universitários
+- Menu de configuração do Universitário
 
 ## **O que não foi feito?**
 - Permitir que o Universitário exclua um Projeto criado
@@ -141,5 +142,5 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 ## **Dificuldades**
 - Trabalhar com a ferramenta Storage do Firebase para armazenar os arquivos que são upados no Projeto
-- Permitir o download de arquivos no sistema
+- Permitir o download de arquivos do sistema
 - Alguns integrantes da equipe estão com dificuldades na utilização do React/Firebase/GitHub
