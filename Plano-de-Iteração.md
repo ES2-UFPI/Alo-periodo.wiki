@@ -116,7 +116,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 2ª Iteração |     Fazer a linkagem do Projeto postado aos seus Details (pelo ID) #17    |    3    |      3 Dias          |    @mateustito    |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Abrir menu de opções ao selecionar um projeto a partir da tela inicial     |    3    |      5 Dias          | @lucasvinicius1 |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Permitir que o universitário exclua projetos cadastrados     |    3    |      3 Dias          | @Hilderlan  |<ul><li>[ ] Ok </li></ul> |
-| 2ª Iteração |     Criar mensagens de conclusão para os eventos     |     2   |      2 Dias          | @pvitoraluz |<ul><li>[ ] Ok </li></ul> |
+| 2ª Iteração |     Criar mensagens de conclusão para os eventos     |     2   |      2 Dias          | @pvitoraluz |<ul><li>[x] Ok </li></ul> |
 | 2ª Iteração |     Ao clicar no icone do usuário, exibir sub-menu com opções de configuração     |    5    |        Dias          |  @Hilderlan  |<ul><li>[ ] Ok </li></ul> |
 | 2ª Iteração |     Incrementar interface do sistema  #21   |    2    |      2 Dias          |  @Hilderlan |<ul><li>  [x] Ok </li></ul> |
 | 2ª Iteração |     Permitir logout do usuário #20    |    3    |      4 Dias          |   @mateustito  |<ul><li>[x] Ok </li></ul> |
@@ -126,9 +126,21 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 ***
 ## **O que foi feito?**
-
+- Criar mensagens de conclusão para os eventos
+- Exibir no projeto o Universitário que o criou
+- Exibir no projeto a sua data de criação
+- Ordenar os projetos começando pelos mais recentes
+- Exibir as iniciais do nome do Universitário que estiver logado
+- Permitir o SignUp do Universitário no sistema
+- Fazer a linkagem do Projeto aos seus detalhes correspondentes
+- Exibir na Home os Projetos que foram criados pelos Universitários
 
 ## **O que não foi feito?**
-
+- Permitir que o Universitário exclua um Projeto criado
+- Exibir as informações do arquivo upado no Projeto e permitir o download deste
 
 ## **Dificuldades**
+- Trabalhar com a ferramenta Storage do Firebase para armazenar os arquivos que são upados no Projeto
+- Permitir o download de arquivos no sistema
+- Alguns integrantes da equipe estão com dificuldades na utilização do React/Firebase/GitHub
+- Alguns integrantes estã
