@@ -143,4 +143,3 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Trabalhar com a ferramenta Storage do Firebase para armazenar os arquivos que são upados no Projeto
 - Permitir o download de arquivos no sistema
 - Alguns integrantes da equipe estão com dificuldades na utilização do React/Firebase/GitHub
-- Alguns integrantes estã
