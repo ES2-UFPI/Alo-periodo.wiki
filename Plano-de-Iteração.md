@@ -6,7 +6,7 @@
 | 09/04/2019 |   v0.1.0  | Definição da 1ª iteração          | Hilderlan Almeida    |
 | 24/04/2019 |   v0.1.0  | Finalização da 1ª iteração          | Mateus Tito    |
 | 24/04/2019 |   v0.2.0  | Definição da 2ª iteração          | Mateus Tito    |
-| 09/05/2019 |   v0.2.0  | Finalização da 2ª iteração          | Mateus Tito    |
+| 08/05/2019 |   v0.2.0  | Finalização da 2ª iteração          | Mateus Tito    |
 
 # **1ª Iteração**
 
