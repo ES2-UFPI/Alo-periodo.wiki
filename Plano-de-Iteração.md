@@ -145,3 +145,17 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Trabalhar com a ferramenta Storage do Firebase para armazenar os arquivos que são upados no Projeto
 - Permitir o download de arquivos do sistema
 - Alguns integrantes da equipe estão com dificuldades na utilização do React/Firebase/GitHub
+
+
+# **3ª Iteração**
+
+## **Informações básicas**
+
+***
+|Descrição           | Valor      |
+|:------------------:|:----------:|
+| Número da iteração |     3      |
+| Data de início     | 09/05/2019 |
+| Data de término    | 24/05/2019 |
+| Duração            |  15 dias   |
+| Pontos planejados  |            |
