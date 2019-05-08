@@ -159,3 +159,16 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | Data de término    | 24/05/2019 |
 | Duração            |  15 dias   |
 | Pontos planejados  |            |
+
+## **Papéis**
+
+***
+Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (Done). No entanto, um integrante não pode revisar o código implementado por ele mesmo.
+
+***
+|           Papel           |       Nome        | Github           |
+|:-------------------------:|:-----------------:|:----------------:|
+| Desenvolvedor e Avaliador | Hilderlan Almeida | @Hilderlan       |
+| Desenvolvedor e Avaliador | Mateus Tito       | @mateustito      |
+| Desenvolvedor e Avaliador | Pedro Vítor       | @pvitoraluz      |
+| Desenvolvedor             | Lucas Vinícius    | @lucasvinicius1  |
