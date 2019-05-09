@@ -53,7 +53,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ## **Sprint Review**
 
 ***
-## **O que foi feito?**
+## **O que foi implementado?**
 
 - Criação da Tela para cadastro de Documento;
 - Criação do Componente Documento, referente ao projeto com o arquivo que será postado no sistema;
@@ -64,7 +64,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Configuração do Firebase ao projeto, para garantir a persistência dos dados;
 - Persistir no banco o Documento criado pelo Universitário na Tela de cadastro de Documento.
 
-## **O que não foi feito?**
+## **O que não foi implementado?**
 
 - Persistência dos dados no banco dos Universitários que foram cadastrados no sistema.
 
@@ -126,7 +126,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ## **Sprint Review**
 
 ***
-## **O que foi feito?**
+## **O que foi implementado?**
 - Criar mensagens de conclusão para os eventos
 - Exibir no projeto o Universitário que o criou
 - Exibir no projeto a sua data de criação
@@ -137,7 +137,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Exibir na Home os Projetos que foram criados pelos Universitários
 - Menu de configuração do Universitário
 
-## **O que não foi feito?**
+## **O que não foi implementado?**
 - Permitir que o Universitário exclua um Projeto criado
 - Exibir as informações do arquivo upado no Projeto e permitir o download deste
 
