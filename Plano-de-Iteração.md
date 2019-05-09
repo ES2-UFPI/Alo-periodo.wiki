@@ -50,7 +50,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 1ª Iteração |     Persistir dados do Documento no banco     |    11    |       10 Dias          | @Hilderlan       |<ul><li>[x] Ok </li></ul> |
 
 
-## **Retrospectiva**
+## **Sprint Review**
 
 ***
 ## **O que foi feito?**
@@ -123,7 +123,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 2ª Iteração |     Permitir logout do usuário #20    |    3    |      4 Dias          |   @mateustito  |<ul><li>[x] Ok </li></ul> |
 
 
-## **Retrospectiva**
+## **Sprint Review**
 
 ***
 ## **O que foi feito?**
