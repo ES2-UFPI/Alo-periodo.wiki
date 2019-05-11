@@ -184,7 +184,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 3ª Iteração |        |        |         Dias          |           |<ul><li>[ ] Ok </li></ul> |
 | 3ª Iteração |         |        |       Dias          |        |<ul><li>[ ] Ok </li></ul> |
 | 3ª Iteração |        |        |       Dias          |            |<ul><li>[ ] Ok </li></ul> |
-| 3ª Iteração |         |        |       Dias          |    @mateustito    |<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração |         |        |       Dias          |        |<ul><li>[ ] Ok </li></ul> |
 
 
 ## **Sprint Review**
