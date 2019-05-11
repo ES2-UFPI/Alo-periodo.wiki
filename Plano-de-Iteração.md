@@ -172,3 +172,28 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | Desenvolvedor e Avaliador | Mateus Tito       | @mateustito      |
 | Desenvolvedor e Avaliador | Pedro Vítor       | @pvitoraluz      |
 | Desenvolvedor             | Lucas Vinícius    | @lucasvinicius1  |
+
+##  **História Planejada**
+
+
+***
+|Iteração     | Casos de Uso | Pontos  | Estimativa de duração |  Responsável    | Finalizada  |
+|:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
+| 3ª Iteração |         |        |       Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração |         |        |       Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração |        |        |         Dias          |           |<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração |         |        |       Dias          |        |<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração |        |        |       Dias          |            |<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração |         |        |       Dias          |    @mateustito    |<ul><li>[ ] Ok </li></ul> |
+
+
+## **Sprint Review**
+
+***
+## **O que foi implementado?**
+
+
+## **O que não foi implementado?**
+
+
+## **Dificuldades**
