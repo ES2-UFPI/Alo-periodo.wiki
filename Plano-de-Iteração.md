@@ -158,7 +158,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | Data de início     | 09/05/2019 |
 | Data de término    | 24/05/2019 |
 | Duração            |  15 dias   |
-| Pontos planejados  |  30          |
+| Pontos planejados  |  35        |
 
 ## **Papéis**
 
@@ -185,7 +185,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 3ª Iteração | Implementar a sub-opção profile #35| 3 | 2 Dias | @pvitoraluz|<ul><li>[ ] Ok </li></ul> |
 | 3ª Iteração | Implementar a sub-opção change password #37| 4 | 3 Dias  | @Hilderlan|<ul><li>[ ] Ok </li></ul> |
 | 3ª Iteração | Configurar o storage do Firebase #36| 9 | 10 Dias|@mateustito|<ul><li>[ ] Ok </li></ul> |
-
+| 3ª Iteração | Fazer protótipo para a organização dos projetos #38 | 5 | 10 Dias|@mateustito @Hilderlan @pvitoraluz | <ul><li>[ ] Ok </li></ul> |
 
 ## **Sprint Review**
 
