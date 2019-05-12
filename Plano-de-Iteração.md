@@ -158,7 +158,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | Data de início     | 09/05/2019 |
 | Data de término    | 24/05/2019 |
 | Duração            |  15 dias   |
-| Pontos planejados  |            |
+| Pontos planejados  |  30          |
 
 ## **Papéis**
 
@@ -179,12 +179,12 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ***
 |Iteração     | Casos de Uso | Pontos  | Estimativa de duração |  Responsável    | Finalizada  |
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
-| 3ª Iteração |Persistir no banco o arquivo do Upload (criação do Projeto)|        |  Dias | @mateustito |<ul><li>[ ] Ok </li></ul> |
-| 3ª Iteração | Permitir que o universitário exclua projetos cadastrados|        | Dias | @pvitoraluz |<ul><li>[ ] Ok </li></ul> |
-| 3ª Iteração | Abrir menu de opções ao selecionar um projeto a partir da tela inicial|        |Dias | @Hilderlan @lucasvinicius1|<ul><li>[ ] Ok </li></ul> |
-| 3ª Iteração | Implementar a sub-opção profile|        | Dias | @pvitoraluz|<ul><li>[ ] Ok </li></ul> |
-| 3ª Iteração | Implementar a sub-opção change password|        | Dias  | @Hilderlan|<ul><li>[ ] Ok </li></ul> |
-| 3ª Iteração | Configurar o storage do Firebase|        |Dias|@mateustito|<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração |Persistir no banco o arquivo do Upload (criação do Projeto) #16| 7 | 6 Dias | @mateustito |<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração | Permitir que o universitário exclua projetos cadastrados #24| 3 | 3 Dias | @pvitoraluz |<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração | Abrir menu de opções ao selecionar um projeto a partir da tela inicial #25| 4 | 5 Dias | @Hilderlan @lucasvinicius1|<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração | Implementar a sub-opção profile #35| 3 | 2 Dias | @pvitoraluz|<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração | Implementar a sub-opção change password #37| 4 | 3 Dias  | @Hilderlan|<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração | Configurar o storage do Firebase #36| 9 | 10 Dias|@mateustito|<ul><li>[ ] Ok </li></ul> |
 
 
 ## **Sprint Review**
