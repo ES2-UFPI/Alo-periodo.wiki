@@ -180,7 +180,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ***
 |Iteração     | Casos de Uso | Pontos  | Estimativa de duração |  Responsável    | Finalizada  |
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
-| 3ª Iteração |Persistir no banco o arquivo do Upload (criação do Projeto) #16| 7 | 6 Dias | @mateustito |<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração |Persistir no banco o arquivo do Upload (criação do Projeto) #16| 7 | 6 Dias | @mateustito |<ul><li>[x] Ok </li></ul> |
 | 3ª Iteração | Permitir que o universitário exclua projetos cadastrados #24| 3 | 3 Dias | @pvitoraluz |<ul><li>[ ] Ok </li></ul> |
 | 3ª Iteração | Abrir menu de opções ao selecionar um projeto a partir da tela inicial #25| 4 | 5 Dias | @Hilderlan @lucasvinicius1|<ul><li>[ ] Ok </li></ul> |
 | 3ª Iteração | Implementar a sub-opção profile #35| 3 | 2 Dias | @pvitoraluz|<ul><li>[ ] Ok </li></ul> |
