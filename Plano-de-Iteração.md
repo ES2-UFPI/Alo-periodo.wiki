@@ -197,6 +197,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Persistir no banco o arquivo do Upload
 - Abrir menu de opções ao selecionar um projeto a partir da tela inicial
 - Fazer protótipo para a organização dos projetos (Em parte)
+- Implementar a sub-opção profile (Em parte, já que não passou no travis)
 
 
 ## **O que não foi implementado?**
@@ -205,6 +206,6 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Implementar a sub-opção profile (Em parte, já que não passou no travis)
 
 ## **Dificuldades**
-- Fazer com que nosso colega Lucas entenda o código
+- Fazer com que um integrante do nosso grupo entenda o código por completo
 - Conciliar o desenvolvimento com as disciplinas correntes
-- Utilizar a Integração Contínua (Travis) de maneira correta
+- Utilizar a Integração Contínua (Travis CI) de maneira correta
