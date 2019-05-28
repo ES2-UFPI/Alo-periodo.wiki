@@ -182,7 +182,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
 | 3ª Iteração |Persistir no banco o arquivo do Upload (criação do Projeto) #16| 7 | 6 Dias | @mateustito |<ul><li>[x] Ok </li></ul> |
 | 3ª Iteração | Permitir que o universitário exclua projetos cadastrados #24| 3 | 3 Dias | @pvitoraluz |<ul><li>[ ] Ok </li></ul> |
-| 3ª Iteração | Abrir menu de opções ao selecionar um projeto a partir da tela inicial #25| 4 | 5 Dias | @Hilderlan @lucasvinicius1|<ul><li>[ ] Ok </li></ul> |
+| 3ª Iteração | Abrir menu de opções ao selecionar um projeto a partir da tela inicial #25| 4 | 5 Dias | @Hilderlan @lucasvinicius1|<ul><li>[x] Ok </li></ul> |
 | 3ª Iteração | Implementar a sub-opção profile #35| 3 | 2 Dias | @pvitoraluz|<ul><li>[ ] Ok </li></ul> |
 | 3ª Iteração | Implementar a sub-opção change password #37| 4 | 3 Dias  | @Hilderlan|<ul><li>[x] Ok </li></ul> |
 | 3ª Iteração | Configurar o storage do Firebase #36| 9 | 10 Dias|@mateustito|<ul><li>[x] Ok </li></ul> |
@@ -192,9 +192,18 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 ***
 ## **O que foi implementado?**
+- Configuração do storage do Firebase
+- Implementação da sub-opção change password
+- Persistir no banco o arquivo do Upload
+- Abrir menu de opções ao selecionar um projeto a partir da tela inicial
+- Fazer protótipo para a organização dos projetos (Em parte)
 
 
 ## **O que não foi implementado?**
-
+- Permitir que o universitário exclua projetos cadastrados
+- Fazer protótipo para a organização dos projetos (Em partes)
+- Implementar a sub-opção profile (Em parte, já que não passou no travis)
 
 ## **Dificuldades**
+- Fazer com que nosso colega Lucas entenda o código
+- Conciliar o desenvolvimento com as disciplinas correntes
