@@ -207,3 +207,4 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ## **Dificuldades**
 - Fazer com que nosso colega Lucas entenda o código
 - Conciliar o desenvolvimento com as disciplinas correntes
+- Utilizar a Integração Contínua (Travis) de maneira correta
