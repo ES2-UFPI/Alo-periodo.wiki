@@ -211,3 +211,50 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Fazer com que um integrante do nosso grupo entenda o código por completo
 - Conciliar o desenvolvimento com as disciplinas correntes
 - Utilizar a Integração Contínua (Travis CI) de maneira correta
+
+
+# **4ª Iteração**
+
+## **Informações básicas**
+
+***
+|Descrição           | Valor      |
+|:------------------:|:----------:|
+| Número da iteração |     4      |
+| Data de início     | 04/06/2019 |
+| Data de término    | 18/06/2019 |
+| Duração            |  15 dias   |
+| Pontos planejados  |            |
+
+## **Papéis**
+
+***
+Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (Done). No entanto, um integrante não pode revisar o código implementado por ele mesmo.
+
+***
+|           Papel           |       Nome        | Github           |
+|:-------------------------:|:-----------------:|:----------------:|
+| Desenvolvedor e Avaliador | Hilderlan Almeida | @Hilderlan       |
+| Desenvolvedor e Avaliador | Mateus Tito       | @mateustito      |
+| Desenvolvedor e Avaliador | Pedro Vítor       | @pvitoraluz      |
+| Desenvolvedor             | Lucas Vinícius    | @lucasvinicius1  |
+
+##  **História Planejada**
+
+
+***
+|Iteração     | Casos de Uso | Pontos  | Estimativa de duração |  Responsável    | Finalizada  |
+|:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
+| 4ª Iteração | Permitir que o universitário exclua projetos cadastrados #24| 3 | 3 Dias | @pvitoraluz |<ul><li>[ ] Ok </li></ul> |
+| 4ª Iteração | Implementar a sub-opção profile #35| 3 | 2 Dias | @pvitoraluz|<ul><li>[ ] Ok </li></ul> |
+| 4ª Iteração | Fazer a organização dos projetos #38 | 5 | 10 Dias|@mateustito @Hilderlan @pvitoraluz | <ul><li>[ ] Ok </li></ul> |
+
+## **Sprint Review**
+
+***
+## **O que foi implementado?**
+
+
+## **O que não foi implementado?**
+
+## **Dificuldades**
