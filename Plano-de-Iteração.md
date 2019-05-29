@@ -8,6 +8,8 @@
 | 24/04/2019 |   v0.2.0  | Definição da 2ª iteração          | Mateus Tito    |
 | 08/05/2019 |   v0.2.0  | Finalização da 2ª iteração          | Mateus Tito    |
 | 09/05/2019 |   v0.3.0  | Definição da 3ª iteração          | Pedro Vitor Araujo Luz    |
+| 28/05/2019 |   v0.3.0  | Finalização da 3ª iteração          | Pedro Vitor Araujo Luz    |
+| 29/05/2019 |   v0.4.0  | Definição da 4ª iteração          | Mateus Tito    |
 
 # **1ª Iteração**
 
