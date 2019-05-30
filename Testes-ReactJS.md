@@ -69,13 +69,13 @@ Escrevendo o primeiro teste:
 
 Vamos utilizar para o exemplo a função _sum()_ que possui o seguinte comportamento:
 
-1. Pode aceitar qualquer número de argumentos
+* Pode aceitar qualquer número de argumentos
 
-2. Requer que todos os argumentos sejam _number_ e lança um erro se algum não for um _number_
+* Requer que todos os argumentos sejam _number_ e lança um erro se algum não for um _number_
 
-3. Calcula e retorna a soma de seus argumentos desde que todos sejam _number_
+* Calcula e retorna a soma de seus argumentos desde que todos sejam _number_
 
-4. Retorna 0 se nenhum argumento for passado
+* Retorna 0 se nenhum argumento for passado
 
 Crie um novo arquivo _sum.js_ no diretório de test do seu projeto e inclua o seguinte trecho de código:
 
