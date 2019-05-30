@@ -12,7 +12,7 @@ Mais especificamente, o Mocha é uma estrutura de teste JavaScript rica em recur
 
 ***
 Para instalar, use o comando:
-
+<p>
 <br />
 `$ npm install mocha --save-dev`
 
@@ -20,6 +20,7 @@ Para instalar, use o comando:
 Vamos instalar o _Expect_ para auxiliar na execução dos testes:
 
 <br />
+</p>
 `$ npm install expect --save-dev`
 
 <br />
