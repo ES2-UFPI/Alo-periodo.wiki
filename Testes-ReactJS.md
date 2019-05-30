@@ -15,7 +15,7 @@ Para instalar, use o comando:
 
 `$ npm install mocha --save-dev`
 
-Vamos instalar o _Expect_ para auxiliar na execução dos testes:
+Vamos instalar o _Expect_ , que é uma biblioteca de asserção que será utilizada para auxiliar na execução dos testes:
 
 `$ npm install expect --save-dev`
 
