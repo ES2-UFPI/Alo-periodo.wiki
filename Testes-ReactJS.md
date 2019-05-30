@@ -46,6 +46,9 @@ Em seguida, modifique o script “test” no seu _package.json_ para executar te
   }
 }
 ```
+Tudo ok até aqui. Agora, com esta configuração, você pode simplesmente executar os testes em seu projeto usando este comando simples:
+
+`npm test`
 
 ### **Primeiro teste unitário para ReactJS**
 
