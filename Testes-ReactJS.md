@@ -36,7 +36,7 @@ Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes e
 ### **Primeiro teste unitário para ReactJS**
 
 ***
-Vamos escrever como exemplo um primeiro teste para um componente chamado de _<Hello />_ que está na pasta _src_ (_source_), comumente utilizada para guardar os aquivos fontes _.js_ :
+Vamos escrever como exemplo um primeiro teste para um componente chamado de <Hello /> que está na pasta _src_ (_source_), comumente utilizada para guardar os aquivos fontes _.js_ :
 
 ********
 
