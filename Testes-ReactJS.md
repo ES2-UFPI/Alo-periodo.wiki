@@ -113,7 +113,39 @@ describe('#sum()', function() {
   
 })
 ```
+Observe que o módulo _sum_ foi necessário no arquivo de teste, embora ainda não tenha sido criado. Observe também que a chamada sum() é empacotada em uma função para testar se um erro é lançado quando argumentos _non-number_ são passados. Este é um requisito da asserção .throw() conforme especificado na documentação de asserções do Chai .
 
+Em seguida, implemente a funcionalidade para a função sum() como uma exportação de módulo, execute os testes e verifique se todos os testes serão aprovados.
+
+Crie um novo arquivo _sum.js_ no diretório raiz do seu projeto contendo o seguinte trecho de código:
+
+```js
+/* sum.js */
+
+module.exports = function() {
+
+  // Convert arguments object to an array
+  var args = Array.prototype.slice.call(arguments);
+  
+  // Throw error if arguments contain non-finite number values
+  if (!args.every(Number.isFinite)) {
+    throw new TypeError('sum() expects only numbers.')
+  }
+  
+  // Return the sum of the arguments
+  return args.reduce(function(a, b) {
+    return a + b
+  }, 0);
+  
+}
+```
+Agora, como já foi até detalhado acima, você pode executar os testes no seu terminal executando o script “test” definido anteriormente:
+
+`npm test`
+
+Se o teste passar e tiver tudo ok, exbirá uma mensagem na cor verde: _4 passing_ , que indica a quantidade de teste que foram verificados e afirmando que foram passados.
+
+Até aqui, tudo ok... :+1: 
 
 
 
