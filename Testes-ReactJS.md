@@ -11,7 +11,7 @@
 
 ***
 
-Para instalar, use o comando:
+<p>Para instalar, use o comando:<br/></p>
 
 `$ npm install mocha --save-dev`
 
