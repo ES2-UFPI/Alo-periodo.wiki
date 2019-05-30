@@ -40,28 +40,28 @@ Vamos escrever como exemplo um primeiro teste para um componente chamado de _Hel
 
 ********
 
-import React from "react";
-import TestUtils from "react-addons-test-utils";
-import expect from "expect";
-import Hello from "../src/hello.js";
+`import React from "react";`
+`import TestUtils from "react-addons-test-utils";`
+`import expect from "expect";`
+`import Hello from "../src/hello.js";`
 
-describe("<Hello />", () => {
+`describe("<Hello />", () => {`
 
-  it("should return an h1 with 'hello' string", () => {
+  `it("should return an h1 with 'hello' string", () => {`
 
-    const component = TestUtils.renderIntoDocument(
-      <Hello />
-    );
+    `const component = TestUtils.renderIntoDocument(`
+      `<Hello />`
+    `);`
 
-    const h1 = TestUtils.findRenderedDOMComponentWithTag(
-      component, "h1"
-    );
+    `const h1 = TestUtils.findRenderedDOMComponentWithTag(`
+      `component, "h1"`
+    `);`
 
-    expect(h1.textContent).toEqual("Hello");
+    `expect(h1.textContent).toEqual("Hello");`
 
-  });
+  `});`
 
-});
+`});`
 
 
 
