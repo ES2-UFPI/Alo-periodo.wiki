@@ -19,13 +19,17 @@ Vamos instalar o _Expect_ para auxiliar na execução dos testes:
 
 `$ npm install expect --save-dev`
 
-Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes em um arquivo chamado _tests.js_:
+Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes em um arquivo chamado _test.js_:
 
 `$ mkdir test`
-***
+
+**
+
 `$ cd test`
-***
-`$ touch index.js`
+
+**
+
+`$ touch test.js`
 
 
 
