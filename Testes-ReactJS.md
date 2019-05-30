@@ -11,8 +11,8 @@ Mais especificamente, o Mocha é uma estrutura de teste JavaScript rica em recur
 ### **Instalação da ferramenta de testes**
 
 ***
-Para instalar, use o comando:
 <p>
+Para instalar, use o comando:
 <br />
 `$ npm install mocha --save-dev`
 
@@ -20,10 +20,12 @@ Para instalar, use o comando:
 Vamos instalar o _Expect_ para auxiliar na execução dos testes:
 
 <br />
-</p>
+
 `$ npm install expect --save-dev`
 
 <br />
+</p>
+
 Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes em um arquivo chamado _test.js_:
 
 `$ mkdir test`
