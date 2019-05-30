@@ -31,6 +31,40 @@ Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes e
 
 `$ touch test.js`
 
+********
+
+### **Primeiro teste unitário para ReactJS**
+
+***
+Vamos escrever como exemplo um primeiro teste para um componente chamado de _<Hello />_ que está na pasta _src_ (_source_), comumente utilizada para guardar os aquivos fontes _.js_ :
+
+********
+
+`import React from "react";`
+`import TestUtils from "react-addons-test-utils";`
+`import expect from "expect";`
+`import Hello from "../src/hello.js";`
+
+`describe("<Hello />", () => {`
+
+  `it("should return an h1 with 'hello' string", () => {`
+
+    `const component = TestUtils.renderIntoDocument(`
+      `<Hello />`
+    `);`
+
+    `const h1 = TestUtils.findRenderedDOMComponentWithTag(`
+      `component, "h1"`
+    `);`
+
+    `expect(h1.textContent).toEqual("Hello");`
+
+  `});`
+
+`});`
+
+
+
 
 
 
