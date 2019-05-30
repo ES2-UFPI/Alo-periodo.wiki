@@ -15,11 +15,11 @@
 
 `$ npm install mocha --save-dev`
 
-Vamos instalar o _Expect_ para auxiliar na execução dos testes:
+<p>Vamos instalar o _Expect_ para auxiliar na execução dos testes:<br/></p>
 
 `$ npm install expect --save-dev`
 
-Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes em um arquivo chamado _test.js_:
+<p>Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes em um arquivo chamado _test.js_:<br/></p>
 
 `$ mkdir test`
 
