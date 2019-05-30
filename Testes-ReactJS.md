@@ -19,6 +19,14 @@ Vamos instalar o _Expect_ para auxiliar na execução dos testes:
 
 `$ npm install expect --save-dev`
 
+Para executar o mocha, podemos simplesmente executar no terminal o comando:
+
+`mocha`
+
+Os arquivos binários ficam na pasta:
+
+`./node_modules/mocha/bin/mocha`
+
 Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes em um arquivo chamado _test.js_:
 
 `$ mkdir test`
@@ -26,6 +34,18 @@ Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes e
 `$ cd test`
 
 `$ touch test.js`
+
+Em seguida, modifique o script “test” no seu package.json para executar testes usando o Mocha. Aqui está como deve ser feito:
+
+```js
+/* package.json */
+
+{
+  "scripts": {
+    "test": "mocha"
+  }
+}
+```
 
 ### **Primeiro teste unitário para ReactJS**
 
