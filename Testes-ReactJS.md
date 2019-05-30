@@ -23,11 +23,11 @@ Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes e
 
 `$ mkdir test`
 
-****
+********
 
 `$ cd test`
 
-****
+********
 
 `$ touch test.js`
 
