@@ -111,7 +111,9 @@ describe('#sum()', function() {
   
 })
 ```
-Observe que o módulo _sum_ foi necessário no arquivo de teste, embora ainda não tenha sido criado. Observe também que a chamada sum() é empacotada em uma função para testar se um erro é lançado quando argumentos _non-number_ são passados. Este é um requisito da asserção .throw() conforme especificado na documentação de asserções do _Chai_.
+Observe que o módulo _sum_ foi necessário no arquivo de teste, embora ainda não tenha sido criado. Observe também que a chamada sum() é empacotada em uma função para testar se um erro é lançado quando argumentos _non-number_ são passados.
+
+Este é um requisito da asserção .throw() conforme especificado na documentação de asserções do _Chai_.
 
 Em seguida, implemente a funcionalidade para a função sum() como uma exportação de módulo, execute os testes e verifique se todos os testes serão aprovados.
 
