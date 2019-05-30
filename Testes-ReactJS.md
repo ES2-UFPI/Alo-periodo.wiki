@@ -22,7 +22,9 @@ Vamos instalar o _Expect_ para auxiliar na execução dos testes:
 Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes em um arquivo chamado _tests.js_:
 
 `$ mkdir test`
+**
 `$ cd test`
+**
 `$ touch index.js`
 
 
