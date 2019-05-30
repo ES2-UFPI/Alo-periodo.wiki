@@ -8,5 +8,24 @@ Mocha é uma framework de teste popular para JavaScript. Ferramentas de teste to
 Mais especificamente, o Mocha é uma estrutura de teste JavaScript rica em recursos em execução no Node.js e no navegador, tornando os testes assíncronos simples e funcionais. Os testes Mocha são executados em série, permitindo relatórios flexíveis e precisos, enquanto mapeiam exceções não detectadas para os casos de teste corretos. Ele é hospedado no GitHub.
 ***
 
+### **Instalação da ferramenta de testes**
+
+***
+Para instalar, use o comando:
+
+`$ npm install mocha --save-dev`
+
+Vamos instalar o _Expect_ para auxiliar na execução dos testes:
+
+`$ npm install expect --save-dev`
+
+Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes em um arquivo chamado _tests.js_:
+
+`$ mkdir test`
+`$ cd test`
+`$ touch index.js`
+
+
+
 
 
