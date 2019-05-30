@@ -33,30 +33,30 @@ Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes e
 Vamos escrever como exemplo um primeiro teste para um componente chamado de _Hello_ que está na pasta _src_ (_source_), comumente utilizada para guardar os aquivos fontes _.js_ :
 
 ********
+```js
+import React from "react";
+import TestUtils from "react-addons-test-utils";
+import expect from "expect";
+import Hello from "../src/hello.js";
 
-`import React from "react";`
-`import TestUtils from "react-addons-test-utils";`
-`import expect from "expect";`
-`import Hello from "../src/hello.js";`
+describe("<Hello />", () => {
 
-`describe("<Hello />", () => {`
+  it("should return an h1 with 'hello' string", () => {
 
-  `it("should return an h1 with 'hello' string", () => {`
+    const component = TestUtils.renderIntoDocument(
+      <Hello />
+    );
 
-    `const component = TestUtils.renderIntoDocument(`
-      `<Hello />`
-    `);`
+    const h1 = TestUtils.findRenderedDOMComponentWithTag(
+      component, "h1"
+    );
 
-    `const h1 = TestUtils.findRenderedDOMComponentWithTag(`
-      `component, "h1"`
-    `);`
+    expect(h1.textContent).toEqual("Hello");
 
-    `expect(h1.textContent).toEqual("Hello");`
+  });
 
-  `});`
-
-`});`
-
+});
+```
 
 
 
