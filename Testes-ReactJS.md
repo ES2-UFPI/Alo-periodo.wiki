@@ -35,7 +35,7 @@ Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes e
 
 `$ touch test.js`
 
-Em seguida, modifique o script “test” no seu package.json para executar testes usando o Mocha. Aqui está como deve ser feito:
+Em seguida, modifique o script “test” no seu _package.json_ para executar testes usando o Mocha. Aqui está como deve ser feito:
 
 ```js
 /* package.json */
