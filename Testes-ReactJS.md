@@ -15,11 +15,11 @@ Para instalar, use o comando:
 
 `$ npm install mocha --save-dev`
 
-Vamos instalar o _Expect_ , que é uma biblioteca de asserção que será utilizada para auxiliar na execução dos testes:
+Vamos instalar o _Chai_ , que é uma biblioteca de asserção que será utilizada para auxiliar na execução dos testes:
 
-`$ npm install expect --save-dev`
+`$ npm i --save-dev chai`
 
-Para executar o mocha, podemos simplesmente executar no terminal o comando:
+Para executar o Mocha, podemos simplesmente executar no terminal o comando:
 
 `mocha`
 
@@ -53,34 +53,66 @@ Tudo ok até aqui. Agora, com esta configuração, você pode simplesmente execu
 ### **Primeiro teste unitário para ReactJS**
 
 ***
-Vamos escrever como exemplo um primeiro teste para um componente chamado de _Hello_ que está na pasta _src_ (_source_), comumente utilizada para guardar os aquivos fontes _.js_ :
+Vamos escrever como exemplo um primeiro teste unitário utilizando o Chai, com o estilo Expect:
 
 ********
 ```js
-import React from "react";
-import TestUtils from "react-addons-test-utils";
-import expect from "expect";
-import Hello from "../src/hello.js";
+var expect = require('chai').expect;
+var numbers = [1, 2, 3, 4, 5];
 
-describe("<Hello />", () => {
-
-  it("should return an h1 with 'hello' string", () => {
-
-    const component = TestUtils.renderIntoDocument(
-      <Hello />
-    );
-
-    const h1 = TestUtils.findRenderedDOMComponentWithTag(
-      component, "h1"
-    );
-
-    expect(h1.textContent).toEqual("Hello");
-
-  });
-
-});
+expect(numbers).to.be.an('array').that.includes(2);
+expect(numbers).to.have.lengthOf(5);
 ```
+********
 
+Escrevendo o primeiro teste:
+
+Vamos utilizar para o exemplo a função _sum()_ que possui o seguinte comportamento:
+
+1. Pode aceitar qualquer número de argumentos
+
+2. Requer que todos os argumentos sejam _number_ e lança um erro se algum não for um _number_
+
+3. Calcula e retorna a soma de seus argumentos desde que todos sejam _number_
+
+4. Retorna 0 se nenhum argumento for passado
+
+Crie um novo arquivo _sum.js_ no diretório de test do seu projeto e inclua o seguinte trecho de código:
+
+```js
+/* test/sum.js */
+
+var sum = require('../sum');
+var expect = require('chai').expect;
+
+describe('#sum()', function() {
+
+  context('without arguments', function() {
+    it('should return 0', function() {
+      expect(sum()).to.equal(0)
+    })
+  })
+  
+  context('with number arguments', function() {
+    it('should return sum of arguments', function() {
+      expect(sum(1, 2, 3, 4, 5)).to.equal(15)
+    })
+    
+    it('should return argument when only one argument is passed', function() {
+      expect(sum(5)).to.equal(5)
+    })
+  })
+  
+  context('with non-number arguments', function() {
+    it('should throw error', function() {
+      expect(function() {
+        sum(1, 2, '3', [4], 5)
+      }).to.throw(TypeError, 'sum() expects only numbers.')
+    })
+  })
+  
+})
+```
 
 
 
