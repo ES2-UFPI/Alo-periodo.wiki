@@ -55,7 +55,6 @@ Tudo ok até aqui. Agora, com esta configuração, você pode simplesmente execu
 ***
 Vamos escrever como exemplo um primeiro teste unitário utilizando o Chai, com o estilo Expect:
 
-********
 ```js
 var expect = require('chai').expect;
 var numbers = [1, 2, 3, 4, 5];
