@@ -62,19 +62,18 @@ var numbers = [1, 2, 3, 4, 5];
 expect(numbers).to.be.an('array').that.includes(2);
 expect(numbers).to.have.lengthOf(5);
 ```
-********
 
 Escrevendo o primeiro teste:
 
 Vamos utilizar para o exemplo a função _sum()_ que possui o seguinte comportamento:
 
-* Pode aceitar qualquer número de argumentos
+* Pode aceitar qualquer número de argumentos ;
 
-* Requer que todos os argumentos sejam _number_ e lança um erro se algum não for um _number_
+* Requer que todos os argumentos sejam _number_ e lança um erro se algum não for um _number_ ;
 
-* Calcula e retorna a soma de seus argumentos desde que todos sejam _number_
+* Calcula e retorna a soma de seus argumentos desde que todos sejam _number_ ;
 
-* Retorna 0 se nenhum argumento for passado
+* Retorna 0 se nenhum argumento for passado ;
 
 Crie um novo arquivo _sum.js_ no diretório de test do seu projeto e inclua o seguinte trecho de código:
 
@@ -112,7 +111,7 @@ describe('#sum()', function() {
   
 })
 ```
-Observe que o módulo _sum_ foi necessário no arquivo de teste, embora ainda não tenha sido criado. Observe também que a chamada sum() é empacotada em uma função para testar se um erro é lançado quando argumentos _non-number_ são passados. Este é um requisito da asserção .throw() conforme especificado na documentação de asserções do Chai .
+Observe que o módulo _sum_ foi necessário no arquivo de teste, embora ainda não tenha sido criado. Observe também que a chamada sum() é empacotada em uma função para testar se um erro é lançado quando argumentos _non-number_ são passados. Este é um requisito da asserção .throw() conforme especificado na documentação de asserções do _Chai_.
 
 Em seguida, implemente a funcionalidade para a função sum() como uma exportação de módulo, execute os testes e verifique se todos os testes serão aprovados.
 
