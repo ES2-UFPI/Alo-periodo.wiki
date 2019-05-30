@@ -31,8 +31,6 @@ Vamos criar uma pasta para manter nossos testes e vamos escrever nossos testes e
 
 `$ touch test.js`
 
-********
-
 ### **Primeiro teste unitário para ReactJS**
 
 ***
