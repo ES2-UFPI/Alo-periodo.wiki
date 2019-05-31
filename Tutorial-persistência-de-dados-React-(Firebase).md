@@ -142,4 +142,4 @@ export const createFile = (file) => {
 ```
 
 
-Agora, temos arquivos sendo atualizados no banco de dados quando forem criados :+1: 
+Agora, temos arquivos sendo atualizados no banco de dados quando forem criados!  :+1: 
