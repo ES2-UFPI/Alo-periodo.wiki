@@ -141,7 +141,7 @@ module.exports = function() {
 ```
 Agora, como já foi até detalhado acima, você pode executar os testes no seu terminal executando o script “test” definido anteriormente:
 
-`npm test`
+`npm run test`
 
 Se o teste passar e tiver tudo ok, exbirá uma mensagem na cor verde: _4 passing_ , que indica a quantidade de teste que foram verificados e afirmando que foram passados.
 
