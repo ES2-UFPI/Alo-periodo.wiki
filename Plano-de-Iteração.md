@@ -252,7 +252,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | 4ª Iteração | Criar Componente Monitor #48 | 2 | 2 Dias| @Hilderlan @mateustito @lucasvinicius1  | <ul><li>[ ] Ok </li></ul> |
 | 4ª Iteração | Criar botão para inscrição na Monitoria #49 | 5 | 5 Dias| @Hilderlan @mateustito @pvitoraluz| <ul><li>[ ] Ok </li></ul> |
 | 4ª Iteração | Configurar servidor Firebase #50 | 4 | 5 Dias| @mateustito | <ul><li>[x] Ok </li></ul> |
-| 4ª Iteração | Criar Componente Notificações #52 | 1 | 2 Dias| @mateustito | <ul><li>[ ] Ok </li></ul> |
+| 4ª Iteração | Criar Componente Notificações #52 | 1 | 2 Dias| @mateustito | <ul><li>[x] Ok </li></ul> |
 | 4ª Iteração | Ativar as Notificações #51 | 2 | 3 Dias| @mateustito | <ul><li>[ ] Ok </li></ul> |
 
 ## **Sprint Review**
