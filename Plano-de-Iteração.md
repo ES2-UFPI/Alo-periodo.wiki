@@ -273,6 +273,10 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Fazer a organização dos projetos
 - Salvar o Universitário como Monitor
 
+## **Abordagem dos testes**
+- Testes implementados em funcionalidades dos componentes que já haviam sido criados
+- ProjectDetails, SignIn e CreateProject
+
 ## **Dificuldades**
 - Conciliar o desenvolvimento com as disciplinas correntes
 - Desenvolver os testes compatíveis com a tecnologia usada
