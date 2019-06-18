@@ -260,17 +260,19 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 ***
 ## **O que foi implementado?**
--Criar componente Notificações
--Ativar as Notificações
--Configurar servidor Firebase
--Criar Componente Monitor
--Criar botão para inscrição na Monitoria
+- Criar componente Notificações
+- Ativar as Notificações
+- Configurar servidor Firebase
+- Criar Componente Monitor
+- Criar botão para inscrição na Monitoria
+
 ## **O que não foi implementado?**
--Implementar a sub-opção profile
--Fazer a organização dos projetos
--Permitir que o universitário exclua projetos cadastrados
--Fazer a verificação de email
--Salvar o Universitário como Monitor
+- Implementar a sub-opção profile
+- Fazer a organização dos projetos
+- Permitir que o universitário exclua projetos cadastrados
+- Fazer a verificação de email
+- Salvar o Universitário como Monitor
+
 ## **Dificuldades**
--Conciliar o desenvolvimento com as disciplinas correntes
--Desenvolver os testes compatíveis com a tecnologia usada
+- Conciliar o desenvolvimento com as disciplinas correntes
+- Desenvolver os testes compatíveis com a tecnologia usada
