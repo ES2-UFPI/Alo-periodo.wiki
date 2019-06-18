@@ -10,6 +10,7 @@
 | 09/05/2019 |   v0.3.0  | Definição da 3ª iteração          | Pedro Vitor Araujo Luz    |
 | 28/05/2019 |   v0.3.0  | Finalização da 3ª iteração          | Pedro Vitor Araujo Luz    |
 | 29/05/2019 |   v0.4.0  | Definição da 4ª iteração          | Mateus Tito    |
+| 18/06/2019 |   v0.4.0  | Finalização da 4ª iteração          | Mateus Tito    |
 
 # **1ª Iteração**
 
