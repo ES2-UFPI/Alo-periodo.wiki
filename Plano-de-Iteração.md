@@ -276,3 +276,4 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ## **Dificuldades**
 - Conciliar o desenvolvimento com as disciplinas correntes
 - Desenvolver os testes compatíveis com a tecnologia usada
+- Dificuldades com a implementação dos testes para ReactJS
