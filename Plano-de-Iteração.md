@@ -277,6 +277,11 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Testes implementados em funcionalidades dos componentes que já haviam sido criados
 - ProjectDetails, SignIn e CreateProject
 
+## **Detalhamento dos testes**
+- Matheus Tito: https://github.com/ES2-UFPI/Alo-periodo/issues/14 - Testa se tem um determinado botão na div.
+- Pedro Vítor e Lucas: https://github.com/ES2-UFPI/Alo-periodo/issues/12 - Testa se o handleChange (Que é referente a qualquer mudança no state) está funcionando como esperado
+- Hilderlan: https://github.com/ES2-UFPI/Alo-periodo/issues/17 - Testa se o que é passado no shallow é o esperado,ou seja, se a renderização ocorreu corretamente
+
 ## **Dificuldades**
 - Conciliar o desenvolvimento com as disciplinas correntes
 - Desenvolver os testes compatíveis com a tecnologia usada
