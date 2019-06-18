@@ -247,9 +247,9 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |Iteração     | Casos de Uso | Pontos  | Estimativa de duração |  Responsável    | Finalizada  |
 |:-----------:|:-----------:|:-------:|:---------------------:|:---------------:|:------------------------:|
 | 4ª Iteração | Permitir que o universitário exclua projetos cadastrados #24| 3 | 3 Dias | @pvitoraluz |<ul><li>[ ] Ok </li></ul> |
-| 4ª Iteração | Implementar a sub-opção profile #35| 3 | 2 Dias | @pvitoraluz|<ul><li>[ ] Ok </li></ul> |
+| 4ª Iteração | Implementar a sub-opção profile #35| 3 | 2 Dias | @pvitoraluz|<ul><li>[x] Ok </li></ul> |
 | 4ª Iteração | Fazer a organização dos projetos #38 | 5 | 10 Dias|@mateustito @Hilderlan @pvitoraluz | <ul><li>[ ] Ok </li></ul> |
-| 4ª Iteração | Fazer a verificação de email #39 | 3 | 4 Dias| @Hilderlan | <ul><li>[ ] Ok </li></ul> |
+| 4ª Iteração | Fazer a verificação de email #39 | 3 | 4 Dias| @Hilderlan | <ul><li>[x] Ok </li></ul> |
 | 4ª Iteração | Criar Componente Monitor #48 | 2 | 2 Dias| @Hilderlan @mateustito @lucasvinicius1  | <ul><li>[x] Ok </li></ul> |
 | 4ª Iteração | Criar botão para inscrição na Monitoria #49 | 1 | 3 Dias| @Hilderlan @mateustito @pvitoraluz| <ul><li>[x] Ok </li></ul> |
 | 4ª Iteração | Salvar o Universitário como Monitor #59 | 5 | 4 Dias| @Hilderlan | <ul><li>[ ] Ok </li></ul> |
@@ -266,12 +266,11 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Configurar servidor Firebase
 - Criar Componente Monitor
 - Criar botão para inscrição na Monitoria
+- Implementar a sub-opção profile
+- Fazer a verificação de email
 
 ## **O que não foi implementado?**
-- Implementar a sub-opção profile
 - Fazer a organização dos projetos
-- Permitir que o universitário exclua projetos cadastrados
-- Fazer a verificação de email
 - Salvar o Universitário como Monitor
 
 ## **Dificuldades**
